@@ -1,0 +1,35 @@
+# Code Owners
+
+* @RasimAghayev
+
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+LICENSE @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+
+.github/ @RasimAghayev
+.gitignore @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+Makefile @RasimAghayev
+
+templates/ @RasimAghayev
+/templates/go-recs/ @RasimAghayev
+/templates/java-recs/ @RasimAghayev
+/templates/python-recs/ @RasimAghayev
+/templates/node-recs/ @RasimAghayev
+/templates/rust-recs/ @RasimAghayev
+
+/kubernetes/ @RasimAghayev
+/docker/ @RasimAghayev
+.github/workflows/ @RasimAghayev
+
+SECURITY.md @RasimAghayev
+.github/dependabot.yml @RasimAghayev
+/templates/*/src/**/recommendations/** @RasimAghayev
+/templates/*/src/**/models/** @RasimAghayev
+/templates/*/src/**/features/** @RasimAghayev
