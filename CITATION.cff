@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "recommendation-api"
+abstract: "Production-ready multi-stack recommendation API template. Supports Go, Java, Python, Node.js, Rust with collaborative filtering, content-based, hybrid, deep learning, bandits, real-time inference, A/B testing, feature stores, vector databases, Docker, Kubernetes, Helm, CI/CD."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/recommendation-api"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
